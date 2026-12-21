@@ -25,4 +25,4 @@ Google Data Analytics Professional Certificate (Coursera, 2026) · Data Analysis
 
 ## Contact
 
-[LinkedIn](https://linkedin.com/in/malak-mohammed-salah) · malakmsalah23@gmail.com
+[LinkedIn](https://www.linkedin.com/in/malak-mohammed-salah-0956192b1) · malakmsalah23@gmail.com
