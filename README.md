@@ -12,6 +12,7 @@ Based in 6th of October City, Giza: open to relocation and remote work.
 | --- | --- | --- |
 | [Amazon Sales Analytics](https://github.com/malak-mo/amazon-sales-analytics-excel) | Where sales and profit come from, by region and shipping mode | Excel |
 | [NAIA Developments Sales](https://github.com/malak-mo/naia-developments-sales-dashboard) | Sales progress and pricing across 150 properties in 3 cities | Excel |
+| [Cairo Airport Analytics](https://github.com/malak-mo/cairo-airport-2025-analytics-dashboard) | Where delays, profit and passenger satisfaction actually come from across 1,500 flights and 800 surveys | Excel |
 
 ## Experience
 
